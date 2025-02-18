@@ -7,8 +7,8 @@ This is the second PyFabricate release.  PyFabricate is a Mac OS X application t
 ### Primary Enhancements
 * PyFabricate allows the project name and module name to be different
 * Bug fix PyFabricate detects pre-existing directories and does not allow the developer to overwrite them
-* Bug fix where code was not recognizing global or local pyenv Python versions
-* Bug where the Python version not correctly set in the generated .mypi.ini
+* Bug fix where PyFabricate was not recognizing global or local pyenv Python versions
+* Bug fix where the Python version was not correctly set in the generated .mypi.ini
 
 The following are the additional issues addressed in this release: 
 
