@@ -2,7 +2,7 @@ PyFabricate 0.9.0
 ---------------------
 
 ### Announcement
-This is the second PyFabricate release.  PyFabricate is a Mac OS X application that simplifies the creation of Python projects. It is an opinionated version of what I think a Python project should look like. Additionally, it assumes usage of certain toolset that enables writing Python Mac OS X applications.  PyFabricate customizable because of its usage of templates to create project files.
+This is the second PyFabricate release.  PyFabricate is a Mac OS X application that simplifies the creation of Python projects. It is an opinionated version of what I think a Python project should look like. Additionally, it assumes usage of certain toolset that enables writing Python Mac OS X applications.  PyFabricate is customizable because of its usage of templates to create project files.
 
 ### Primary Enhancements
 * PyFabricate allows the project name and module name to be different
